@@ -1,6 +1,6 @@
 ﻿# Well-Free Acoustic Impedance Inversion with Bayesian Physics-Informed Neural Networks (B-PINN)
 
-> **Status: work in progress** (Master's research, Institut Teknologi Sepuluh Nopember). Results below are preliminary and not peer-reviewed.
+> **Status: work in progress**. Results below are preliminary and not peer-reviewed.
 
 ## Problem
 
